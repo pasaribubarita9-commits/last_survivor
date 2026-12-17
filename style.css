@@ -1,0 +1,119 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background:
+        radial-gradient(circle at center, #263445 0%, #101820 55%, #080d12 100%);
+    color: white;
+    min-height: 100vh;
+}
+
+.game-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 20px;
+}
+
+.game-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.game-header h1 {
+    font-size: 48px;
+    font-weight: 900;
+    letter-spacing: 5px;
+}
+
+.game-header h1 span {
+    color: #ef4444;
+}
+
+.game-header p {
+    color: #94a3b8;
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-top: 10px;
+}
+
+.menu-box {
+    width: 100%;
+    max-width: 480px;
+    padding: 40px 30px;
+    text-align: center;
+    background: rgba(25, 37, 49, 0.95);
+    border: 1px solid #475569;
+    border-radius: 18px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+.zombie-icon {
+    font-size: 65px;
+    color: #ef4444;
+    margin-bottom: 15px;
+}
+
+.menu-box h2 {
+    font-size: 28px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.description {
+    color: #cbd5e1;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+#startButton {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 8px;
+    background: #dc2626;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#startButton:hover {
+    background: #991b1b;
+    transform: scale(1.03);
+}
+
+.instructions {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #475569;
+}
+
+.instructions h3 {
+    color: #f87171;
+    font-size: 13px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.instructions p {
+    color: #cbd5e1;
+    font-size: 13px;
+    margin: 9px 0;
+}
+
+footer {
+    margin-top: 30px;
+    color: #64748b;
+    font-size: 11px;
+    letter-spacing: 2px;
+}

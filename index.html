@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LAST SURVIVOR - Zombie Survival</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game-container">
+
+        <header class="game-header">
+            <h1>LAST <span>SURVIVOR</span></h1>
+            <p>THE WORLD HAS FALLEN. SURVIVE.</p>
+        </header>
+
+        <main class="menu-box" id="menuScreen">
+            <div class="zombie-icon">☣</div>
+            <h2>ARE YOU READY?</h2>
+            <p class="description">
+                Bertahan hidup dari serangan zombie.
+                Kalahkan mereka dan jadilah survivor terakhir!
+            </p>
+            <button id="startButton">START GAME</button>
+
+            <div class="instructions">
+                <h3>HOW TO PLAY</h3>
+                <p>W A S D : Bergerak</p>
+                <p>MOUSE : Mengarahkan tembakan</p>
+                <p>KLIK KIRI : Menembak</p>
+            </div>
+        </main>
+
+        <section id="gameScreen" class="game-screen" hidden>
+            <div class="game-info">
+                <span>❤️ HP: <b id="health">100</b></span>
+                <span>☠ SCORE: <b id="score">0</b></span>
+                <span>WAVE: <b id="wave">1</b></span>
+                <span>🔫 AMMO: <b id="ammo">12 / 60</b></span>
+            </div>
+
+            <canvas id="gameCanvas" width="900" height="550"></canvas>
+
+            <p class="game-hint">WASD untuk bergerak • Klik kiri untuk menembak</p>
+        </section>
+        <section id="gameOverScreen" class="menu-box" hidden>
+            <h2>GAME OVER</h2>
+            <p class="description">Kamu gagal bertahan hidup!</p>
+            <p>FINAL SCORE: <b id="finalScore">0</b></p>
+            <button id="restartButton">PLAY AGAIN</button>
+        </section>
+
+        <footer>
+            <p>LAST SURVIVOR © 2026</p>
+        </footer>
+
+    </div>
+
+    <script src="game.js"></script>
+</body>
+
+</html>
